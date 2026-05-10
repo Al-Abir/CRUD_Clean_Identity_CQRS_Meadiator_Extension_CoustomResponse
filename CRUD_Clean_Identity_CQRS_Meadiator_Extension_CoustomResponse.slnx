@@ -1,1 +1,9 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/API/" />
+  <Folder Name="/src/Core/">
+    <Project Path="src/Core/CleanArchitectureDemo.Domain/CleanArchitectureDemo.Domain.csproj" Id="1246ec8f-c530-4e1d-ad2f-6fa3651db472" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/" />
+  <Folder Name="/test/" />
+</Solution>
